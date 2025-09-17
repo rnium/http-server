@@ -31,7 +31,7 @@ func main() {
 			"Method: %v\nTarget: %v\nVersion: %v",
 			request.RequestLine.Method,
 			request.RequestLine.Target,
-			request.RequestLine.Version,
+			request.RequestLine.HttpVersion,
 		)
 
 	}
